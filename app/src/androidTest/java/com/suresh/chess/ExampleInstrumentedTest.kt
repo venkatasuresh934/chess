@@ -1,4 +1,4 @@
-package com.suresh.chess_game
+package com.suresh.chess
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -19,6 +19,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.suresh.chess_game", appContext.packageName)
+        assertEquals("com.suresh.chess", appContext.packageName)
     }
 }

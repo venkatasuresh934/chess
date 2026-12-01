@@ -31,12 +31,20 @@ from Android Studio, 2026-12-01, shows placeholder screen.** 36 tasks, all up-to
 configuration cache reused.
 
 ## Phase 1 — Project baseline
-- [ ] Create/inspect Kotlin + Compose Android project.
-- [ ] Confirm package ID and min SDK based on target/dependencies.
-- [ ] Use compatible wrapper/AGP/Kotlin versions.
-- [ ] Add Git ignore and all four Markdown docs at repository root.
-- [ ] Build and launch.
+- [x] Create/inspect Kotlin + Compose Android project.
+- [x] Confirm package ID and min SDK based on target/dependencies.
+- [x] Use compatible wrapper/AGP/Kotlin versions.
+- [x] Add Git ignore and all four Markdown docs at repository root.
+- [x] Build and launch.
 Acceptance: clean baseline build and understood Git status.
+
+Decisions recorded (2026-12-02):
+- App display name: **ManaChess** (was "chess_game")
+- Package ID: **com.suresh.chess** (was "com.suresh.chess_game")
+- minSdk: **24** (kept)
+- Build verified: **BUILD SUCCESSFUL in 1m 35s** (19 executed, 17 up-to-date, config cache stored)
+- Package name in merged manifest: `com.suresh.chess`
+- Launch verified: **Pixel_6 (API 35) shows "ManaChess" app with new package**
 
 ## Phase 2 — Architecture and UI foundation
 - [ ] Establish navigation and package boundaries.
@@ -118,8 +126,8 @@ Use clear commits after stable tested milestones. Never commit secrets or push u
 ## Status tracker
 | Phase | Status | Evidence |
 |---|---|---|
-| 0. Environment | Not started | |
-| 1. Project baseline | Not started | |
+| 0. Environment | Complete | Build verified; launched on Pixel_6 (API 35) from Android Studio, 2026-12-01, shows placeholder screen. |
+| 1. Project baseline | Complete | App renamed to ManaChess, package changed to com.suresh.chess, minSdk 24 kept. Build BUILD SUCCESSFUL in 1m 35s. Launched on Pixel_6. |
 | 2. Architecture/UI | Not started | |
 | 3. Rules dependency | Not started | |
 | 4. Interactive board | Not started | |

@@ -1,4 +1,4 @@
-    package com.suresh.chess_game
+    package com.suresh.chess
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -11,7 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.suresh.chess_game.ui.theme.Chess_gameTheme
+import com.suresh.chess.ui.theme.Chess_gameTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

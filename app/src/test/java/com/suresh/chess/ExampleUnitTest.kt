@@ -1,4 +1,4 @@
-package com.suresh.chess_game
+package com.suresh.chess
 
 import org.junit.Test
 

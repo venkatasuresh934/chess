@@ -1,4 +1,4 @@
-package com.suresh.chess_game.ui.theme
+package com.suresh.chess.ui.theme
 
 import android.app.Activity
 import android.os.Build

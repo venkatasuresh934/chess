@@ -1,4 +1,4 @@
-package com.suresh.chess_game.ui.theme
+package com.suresh.chess.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.suresh.chess_game"
+    namespace = "com.suresh.chess"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.suresh.chess_game"
+        applicationId = "com.suresh.chess"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
